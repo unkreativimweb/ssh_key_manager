@@ -1,0 +1,1 @@
+"""Minimalistischer, plattformübergreifender SSH-Key & Config Manager."""
